@@ -1,0 +1,249 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Mike Saunders Carpet Fitting — St Thomas, Exeter — 5.0 Rated</title>
+<meta name="description" content="Independent carpet fitter in Exeter. Supply &amp; fit or fit-only, stairs, uneven floors, conservatories. Free quotes, no surprises. Call or text 07790 957952.">
+<style>
+  :root{
+    --grey:#544f4a;
+    --grey-dark:#3b3733;
+    --grey-light:#efebe6;
+    --orange:#c45f26;
+    --orange-dark:#a14a1a;
+    --white:#fdfbf8;
+  }
+  *{margin:0;padding:0;box-sizing:border-box;}
+  html{scroll-behavior:smooth;}
+  body{
+    font-family:'Segoe UI',Verdana,system-ui,sans-serif;
+    font-size:20px;line-height:1.65;
+    color:var(--grey-dark);
+    background:var(--grey-light);
+    /* carpet weave texture */
+    background-image:
+      repeating-linear-gradient(0deg, rgba(84,79,74,.05) 0 2px, transparent 2px 6px),
+      repeating-linear-gradient(90deg, rgba(84,79,74,.05) 0 2px, transparent 2px 6px);
+  }
+  h1,h2,h3{line-height:1.15;font-weight:800;}
+  .wrap{max-width:920px;margin:0 auto;padding:0 22px;}
+  section{padding:56px 0;}
+  h2{font-size:clamp(28px,4.5vw,40px);margin-bottom:26px;color:var(--grey-dark);}
+  h2 span{color:var(--orange);}
+
+  /* hero */
+  header{
+    background:var(--grey-dark);
+    background-image:
+      repeating-linear-gradient(0deg, rgba(255,255,255,.03) 0 2px, transparent 2px 7px),
+      repeating-linear-gradient(90deg, rgba(255,255,255,.03) 0 2px, transparent 2px 7px);
+    color:var(--white);
+    padding:64px 20px 56px;text-align:center;
+  }
+  .rating{
+    display:inline-block;background:var(--orange);
+    padding:6px 18px;border-radius:6px;
+    font-weight:700;font-size:17px;margin-bottom:22px;letter-spacing:.03em;
+  }
+  header h1{font-size:clamp(36px,7vw,62px);}
+  header h1 em{font-style:normal;color:#e8975c;}
+  .tagline{font-size:clamp(21px,3.5vw,28px);margin-top:14px;color:#d9d2c8;}
+  .hero-sub{margin-top:10px;font-size:18px;color:#b3a99c;}
+  .cta-row{display:flex;gap:16px;justify-content:center;flex-wrap:wrap;margin-top:32px;}
+  .btn{
+    display:inline-block;text-decoration:none;
+    font-size:22px;font-weight:800;
+    padding:16px 32px;border-radius:10px;
+    box-shadow:0 4px 0 rgba(0,0,0,.3);
+  }
+  .btn.call{background:var(--orange);color:#fff;}
+  .btn.call:hover{background:var(--orange-dark);}
+  .btn.sms{background:var(--white);color:var(--grey-dark);}
+  .btn.sms:hover{background:#e7e0d6;}
+  .solo-note{
+    margin-top:18px;font-size:17px;color:#cfc6b9;font-style:italic;
+    max-width:520px;margin-left:auto;margin-right:auto;
+  }
+
+  /* services */
+  .cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:20px;}
+  .card{
+    background:var(--white);border-radius:12px;
+    border-top:6px solid var(--orange);
+    padding:26px 24px;
+    box-shadow:0 3px 10px rgba(59,55,51,.12);
+  }
+  .card h3{font-size:22px;margin-bottom:10px;color:var(--grey-dark);}
+  .card p{font-size:18px;color:var(--grey);}
+
+  /* rescue jobs */
+  .rescue{background:var(--grey-dark);color:var(--white);
+    background-image:
+      repeating-linear-gradient(0deg, rgba(255,255,255,.03) 0 2px, transparent 2px 7px),
+      repeating-linear-gradient(90deg, rgba(255,255,255,.03) 0 2px, transparent 2px 7px);
+  }
+  .rescue h2{color:var(--white);}
+  .rescue .lead{font-size:21px;max-width:680px;margin-bottom:24px;color:#e3dcd2;}
+  .rescue ul{list-style:none;}
+  .rescue li{
+    font-size:19px;padding:14px 0 14px 40px;position:relative;
+    border-bottom:1px solid rgba(255,255,255,.12);
+  }
+  .rescue li::before{
+    content:"✔";position:absolute;left:0;color:var(--orange);
+    font-size:22px;font-weight:800;
+  }
+
+  /* pricing promise */
+  .promise{
+    background:var(--white);border-radius:14px;
+    border:3px solid var(--orange);
+    padding:36px 32px;text-align:center;
+    box-shadow:0 4px 14px rgba(59,55,51,.12);
+  }
+  .promise h2{margin-bottom:14px;}
+  .promise p{font-size:21px;max-width:640px;margin:0 auto 10px;}
+  .promise strong{color:var(--orange);}
+
+  /* testimonials */
+  .quotes{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:20px;}
+  .quote{
+    background:var(--white);border-radius:12px;padding:26px 24px;
+    box-shadow:0 3px 10px rgba(59,55,51,.12);
+  }
+  .stars{color:var(--orange);font-size:20px;letter-spacing:.12em;margin-bottom:10px;}
+  .quote p{font-size:18px;font-style:italic;margin-bottom:12px;}
+  .quote .who{font-weight:700;font-size:16px;color:var(--grey);}
+
+  /* gallery */
+  .gallery{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:16px;}
+  .ph{
+    aspect-ratio:4/3;border-radius:10px;
+    background:linear-gradient(135deg,#cfc6b9,#b3a99c);
+    border:2px dashed var(--grey);
+    display:flex;align-items:center;justify-content:center;
+    color:var(--grey-dark);font-size:16px;text-align:center;padding:14px;
+  }
+
+  /* area + footer */
+  .area{background:var(--grey-light);text-align:center;}
+  .area p{font-size:20px;max-width:640px;margin:0 auto;}
+  footer{
+    background:var(--grey-dark);color:#cfc6b9;text-align:center;
+    padding:34px 20px;font-size:16px;
+  }
+  footer a{color:#e8975c;text-decoration:none;font-weight:700;}
+
+  /* sticky mobile call bar */
+  .callbar{display:none;}
+  @media(max-width:700px){
+    body{font-size:19px;padding-bottom:78px;}
+    .callbar{
+      display:flex;position:fixed;bottom:0;left:0;right:0;z-index:50;
+      box-shadow:0 -3px 12px rgba(0,0,0,.25);
+    }
+    .callbar a{
+      flex:1;text-align:center;padding:18px 8px;
+      font-size:20px;font-weight:800;text-decoration:none;
+    }
+    .callbar .c{background:var(--orange);color:#fff;}
+    .callbar .s{background:var(--grey-dark);color:#fff;}
+  }
+</style>
+</head>
+<body>
+
+<header>
+  <div class="wrap">
+    <span class="rating">★★★★★ 5.0 Rated &middot; Independent &middot; St Thomas, Exeter</span>
+    <h1>Mike Saunders <em>Carpet Fitting</em></h1>
+    <p class="tagline">Old-school carpet fitting, done properly.</p>
+    <p class="hero-sub">34 Cowick Road, St Thomas, Exeter</p>
+    <div class="cta-row">
+      <a class="btn call" href="tel:07790957952">📞 Call 07790 957952</a>
+      <a class="btn sms" href="sms:07790957952?body=Hi%20Mike%2C%20I%27d%20like%20a%20quote%20for%20carpet%20fitting.">💬 Text for a Quote</a>
+    </div>
+    <p class="solo-note">I work solo and can't always answer mid-fit — text me and I'll get back to you the same day.</p>
+  </div>
+</header>
+
+<section id="services">
+  <div class="wrap">
+    <h2>What I <span>Do</span></h2>
+    <div class="cards">
+      <div class="card"><h3>Supply &amp; Fit</h3><p>Quality carpet sourced at trade prices, measured and fitted properly. One job, one person, no middlemen.</p></div>
+      <div class="card"><h3>Fit-Only</h3><p>Bought your own carpet online or in a sale? No problem — I'll fit it as carefully as if I'd supplied it myself.</p></div>
+      <div class="card"><h3>Stairs &amp; Landings</h3><p>Tight winders, bullnoses and runners — the fiddly stuff done right, with no creaks or lifting edges.</p></div>
+      <div class="card"><h3>Uneven Floors</h3><p>Old Exeter houses rarely have flat floors. Screeding, ply-lining and prep so your carpet sits perfectly.</p></div>
+      <div class="card"><h3>Conservatories</h3><p>Awkward shapes and thresholds handled neatly, with the right underlay for temperature swings.</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="rescue" id="rescue">
+  <div class="wrap">
+    <h2>The Jobs Others Walk Away From</h2>
+    <p class="lead">A lot of my work comes from putting right jobs other fitters botched — or wouldn't touch at all. If you've been told "it can't be done", give me a ring before you give up.</p>
+    <ul>
+      <li>Re-stretching and repairing badly fitted carpet</li>
+      <li>Stairs other fitters refused to quote on</li>
+      <li>Wonky, creaky and uneven subfloors</li>
+      <li>Patch repairs instead of pushing you to re-carpet</li>
+      <li>Small jobs the big firms won't take on</li>
+    </ul>
+  </div>
+</section>
+
+<section id="pricing">
+  <div class="wrap">
+    <div class="promise">
+      <h2>Plain <span>Pricing</span></h2>
+      <p><strong>Free quotes. No surprises.</strong></p>
+      <p>The price I quote is the price you pay. No call-out fees, no "while we're at it" extras, no hidden bits on the invoice. If something unexpected turns up under the old carpet, we talk about it before I do anything.</p>
+    </div>
+  </div>
+</section>
+
+<section id="reviews">
+  <div class="wrap">
+    <h2>What <span>Customers Say</span></h2>
+    <div class="quotes">
+      <div class="quote"><div class="stars">★★★★★</div><p>"Two other fitters refused our stairs. Mike did them beautifully in a morning."</p><span class="who">— Google review</span></div>
+      <div class="quote"><div class="stars">★★★★★</div><p>"Sorted out a terrible job done by a previous fitter. Should have called Mike first."</p><span class="who">— Google review</span></div>
+      <div class="quote"><div class="stars">★★★★★</div><p>"Tidy, honest and fair on price. You can tell he takes pride in it."</p><span class="who">— Google review</span></div>
+    </div>
+  </div>
+</section>
+
+<section id="gallery">
+  <div class="wrap">
+    <h2>Recent <span>Work</span></h2>
+    <div class="gallery">
+      <div class="ph">[ photo — stair runner, Heavitree ]</div>
+      <div class="ph">[ photo — lounge supply &amp; fit ]</div>
+      <div class="ph">[ photo — conservatory fit ]</div>
+      <div class="ph">[ photo — subfloor prep &amp; finish ]</div>
+    </div>
+  </div>
+</section>
+
+<section class="area" id="area">
+  <div class="wrap">
+    <h2>Service <span>Area</span></h2>
+    <p>Based at 34 Cowick Road, St Thomas — covering all of Exeter and nearby: Exwick, Alphington, Heavitree, Topsham, Pinhoe, Crediton and the surrounding villages.</p>
+  </div>
+</section>
+
+<footer>
+  <p><strong>Mike Saunders Carpet Fitting</strong> · 34 Cowick Road, St Thomas, Exeter</p>
+  <p>Call or text <a href="tel:07790957952">07790 957952</a> · Free quotes · 5.0 ★ rated</p>
+</footer>
+
+<div class="callbar">
+  <a class="c" href="tel:07790957952">📞 Call Mike</a>
+  <a class="s" href="sms:07790957952?body=Hi%20Mike%2C%20I%27d%20like%20a%20quote%20for%20carpet%20fitting.">💬 Text a Quote</a>
+</div>
+
+</body>
+</html>
